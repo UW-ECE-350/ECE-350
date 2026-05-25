@@ -11,6 +11,7 @@
 
 #ifndef INC_COMMON_H_
 #define INC_COMMON_H_
-
+#define MAIN_STACK_SIZE 0x4000
+#define THREAD_STACK_SIZE 0x4000
 
 #endif /* INC_COMMON_H_ */
