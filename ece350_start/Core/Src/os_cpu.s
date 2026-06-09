@@ -2,9 +2,9 @@
 .cpu cortex-m4 //tells Assembler to generate instructions for Cortex-M4 
 .thumb //tells Assembler to use Thumb instruction set
 
-
 .global SVC_Handler //indicates to the linker that this function exists
 .thumb_func //marks the following symbol as a Thumb function *Required above every function, otherwise will Hardfault! 
+
 SVC_Handler: //function name
 //This function serves as a wrapper of SVC_Handler_Main, and passes in the correct stack pointer
 	TST LR, 4 //Tests bit2 in LR (4 is 0b100, i.e. bit2 is 1)
